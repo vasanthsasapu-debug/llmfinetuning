@@ -1,0 +1,32 @@
+# =============================================
+# LLM Fine-Tuning: FinQA with QLoRA
+# Python 3.10+ | CUDA 11.8+
+# =============================================
+
+# Core
+torch>=2.1.0
+transformers>=4.38.0
+datasets>=2.16.0
+accelerate>=0.27.0
+
+# QLoRA
+peft>=0.8.0
+bitsandbytes>=0.42.0
+trl>=0.7.10
+
+# Evaluation
+scikit-learn>=1.4.0
+
+# Experiment Tracking
+wandb>=0.16.0
+
+# Data / Utilities
+pandas>=2.1.0
+numpy>=1.26.0
+pyyaml>=6.0.1
+tqdm>=4.66.0
+huggingface-hub>=0.20.0
+sentencepiece>=0.1.99
+
+# Inference UI
+gradio>=4.15.0

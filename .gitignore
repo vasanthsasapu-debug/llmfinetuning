@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Data & Models (large files)
+data/processed/
+data/raw/
+results/*/checkpoint-*
+results/*/final_model/
+*.pt
+*.bin
+*.safetensors
+
+# Keep structure
+!data/.gitkeep
+!results/.gitkeep
+
+# Logs
+logs/
+*.log
+wandb/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.key
+*.pem
